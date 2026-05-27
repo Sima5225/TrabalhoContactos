@@ -1,0 +1,49 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+@layer base {
+    body {
+        @apply bg-gradient-to-br from-slate-100 via-white to-slate-200 text-slate-900;
+        font-family: var(--font-sans);
+    }
+
+    .btn-primary {
+        @apply bg-gradient-to-r from-primary to-secondary text-white shadow-xl border-none;
+    }
+
+    .btn-secondary {
+        @apply bg-base-200 text-slate-900 shadow-sm border-none;
+    }
+
+    .table thead tr {
+        @apply bg-base-200;
+    }
+
+    .table tbody tr:hover {
+        @apply bg-slate-50;
+    }
+}
+
+@layer components {
+    .page-panel {
+        @apply bg-white/95 border border-slate-200 shadow-xl rounded-[2rem];
+    }
+
+    .hero-card {
+        @apply bg-gradient-to-r from-primary/10 to-secondary/10 border border-slate-200 rounded-[1.75rem] p-6 shadow-md;
+    }
+
+    .form-panel {
+        @apply bg-white/95 rounded-[2rem] border border-slate-200 shadow-xl;
+    }
+}
+
